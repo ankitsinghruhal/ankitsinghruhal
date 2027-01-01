@@ -1,0 +1,1 @@
+this is a collection of letters written by a man to himself. he is justing talking to himslef about the things because no ther person can understand him. He is alone.
